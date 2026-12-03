@@ -1,6 +1,6 @@
 script_name('NRHelper')
 script_author('allecsei')
-local VERSION = '2.0a'  
+local VERSION = '1.0a'  
 script_version(VERSION)
 script_description('News Reporters Helper')
 

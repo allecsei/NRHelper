@@ -1,17 +1,8 @@
--- =====================================================================
---  NRHelper.lua  -  News Reporters Helper
---  Conversie din CLEO (NRHelper.cs) in Lua / MoonLoader, cu mimgui + fAwesome6
---  Autori script original: allecsei
---
---  Necesita (in moonloader\lib): mimgui, fAwesome6.lua   |   SAMPFUNCS + MoonLoader
---  Setari: moonloader\config\NRHelper.ini (la prima rulare se copiaza cleo\NRHelper.ini, daca exista)
---          [SALUT] Chat1..Chat6, [BuyGun] <arma>, [Pachet] Pachet
--- =====================================================================
 script_name('NRHelper')
 script_author('allecsei')
-local VERSION = '1.0a'   -- <-- la fiecare update nou cresti DOAR aici (ex: '1.0b', '1.1')
+local VERSION = '1.0b'  
 script_version(VERSION)
-script_description('News Reporters Helper - mimgui + fAwesome6 (conversie din CLEO)')
+script_description('News Reporters Helper')
 
 local imgui = require 'mimgui'
 local ffi   = require 'ffi'
@@ -23,8 +14,8 @@ local new  = imgui.new
 local V2   = imgui.ImVec2
 local V4   = imgui.ImVec4
 
-local TIMER_SECONDS     = 180   -- timer dupa ce publici TU un news (3 minute)
-local COLLEAGUE_SECONDS = 60    -- timer dupa ce publica un COLEG un news (1 minut)
+local TIMER_SECONDS     = 180   
+local COLLEAGUE_SECONDS = 60   
 
 -- ---------------------------------------------------------------------
 --  Culori
